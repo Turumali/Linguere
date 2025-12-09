@@ -1,0 +1,9 @@
+{
+  "name": " LINGUERE",
+  "description": "Application 2-en-1 : Protection VBG & Géolocalisation des Enfants/Personnes Vulnérables. Une plateforme sécuritaire et sociale pour l'Afrique de l'Ouest.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
